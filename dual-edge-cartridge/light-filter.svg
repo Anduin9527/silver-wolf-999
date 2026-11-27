@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="66mm" height="80mm" viewBox="0 0 66 80">
+  <title>银狼 999 · 左右透光渐变滤片 · 1:1</title>
+  <desc>66 × 80 mm 正视定位画布，按实际尺寸打印在透明膜上。彩色区域以灯槽中心线为基准，两边各预留 0.35 mm 遮边。</desc>
+  <defs>
+    <linearGradient id="light0" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9d37fb" />
+      <stop offset="19%" stop-color="#7946ff" />
+      <stop offset="36%" stop-color="#b3a4ff" />
+      <stop offset="61%" stop-color="#e6fbff" />
+      <stop offset="82%" stop-color="#36dcff" />
+      <stop offset="100%" stop-color="#1678ed" />
+    </linearGradient>
+    <linearGradient id="light1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#128aff" />
+      <stop offset="19%" stop-color="#38dfff" />
+      <stop offset="36%" stop-color="#e6fbff" />
+      <stop offset="61%" stop-color="#d8c6ff" />
+      <stop offset="82%" stop-color="#9b53ff" />
+      <stop offset="100%" stop-color="#b22ef2" />
+    </linearGradient>
+    <clipPath id="front-clip">
+      <path d="M .7 5.8 H 6.4 L 12.1 12.9 H 53.9 L 59.6 5.8 H 65.3 Q 66 5.8 66 6.6 V 14.3 L 63.15 21.5 V 62.25 L 66 67.3 V 79.35 Q 66 80 65.35 80 H .65 Q 0 80 0 79.35 V 67.3 L 2.85 62.25 V 21.5 L 0 14.3 V 6.6 Q 0 5.8 .7 5.8 Z" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#front-clip)">
+    <g id="double-rail-1">
+      <path d="M-1 14.15 L4.46 22.0 V62.76 L-1 69.96" fill="none" stroke="url(#light0)" stroke-width="1.99" stroke-linejoin="round" />
+      <path d="M-1 10.45 L6.67 21.38 V63.52 L-1 73.66" fill="none" stroke="url(#light0)" stroke-width="1.99" stroke-linejoin="round" />
+    </g>
+    <g id="double-rail-2" transform="translate(66 0) scale(-1 1)">
+      <path d="M-1 14.15 L4.46 22.0 V62.76 L-1 69.96" fill="none" stroke="url(#light1)" stroke-width="1.99" stroke-linejoin="round" />
+      <path d="M-1 10.45 L6.67 21.38 V63.52 L-1 73.66" fill="none" stroke="url(#light1)" stroke-width="1.99" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>
